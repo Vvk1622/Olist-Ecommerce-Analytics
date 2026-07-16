@@ -291,13 +291,13 @@ Dashboard Features
 
 ## Category Dashboard
 
-![Categories](Dashboard_Images/05_categories.png)
+![Categories](Dashboard_Images/05_category.png)
 
 ---
 
 ## Funnel Performance
 
-![Funnel](Dashboard_Images/06_funnel_performance.png)
+![Funnel](Dashboard_Images/06_funnel_perfromance.png)
 
 ---
 
