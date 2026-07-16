@@ -273,7 +273,7 @@ Dashboard Features
 
 ## Customer Dashboard
 
-![Customers](Dashboard_Images/02_Customers.png)
+![Customers](Dashboard_Images/02_customers.png)
 
 ---
 
