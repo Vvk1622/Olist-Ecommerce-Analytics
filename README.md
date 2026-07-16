@@ -267,7 +267,7 @@ Dashboard Features
 
 ## Executive Summary
 
-![Summary](Dashboard_Images/01_Summary.png)
+![Summary](Dashboard_Images/01_summary.png)
 
 ---
 
