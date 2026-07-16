@@ -279,25 +279,25 @@ Dashboard Features
 
 ## Orders Dashboard
 
-![Orders](Dashboard_Images/03_Orders.png)
+![Orders](Dashboard_Images/03_orders.png)
 
 ---
 
 ## Seller Dashboard
 
-![Sellers](Dashboard_Images/04_Sellers.png)
+![Sellers](Dashboard_Images/04_sellers.png)
 
 ---
 
 ## Category Dashboard
 
-![Categories](Dashboard_Images/05_Categories.png)
+![Categories](Dashboard_Images/05_categories.png)
 
 ---
 
 ## Funnel Performance
 
-![Funnel](Dashboard_Images/06_Funnel_Performance.png)
+![Funnel](Dashboard_Images/06_funnel_performance.png)
 
 ---
 
